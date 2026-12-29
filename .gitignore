@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and API keys
+.env
+.env.*
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# Saved machine learning models
+*.pkl
+*.joblib
+
+# Operating system files
+.DS_Store
+Thumbs.db
