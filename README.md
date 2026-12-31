@@ -264,7 +264,7 @@ Future optimization constraints may include:
 StaffSmart/
 │
 ├── notebooks/
-│   ├── 01_data_audit.ipynb
+│   ├── 01_data_collection.ipynb
 │   ├── 02_data_cleaning.ipynb
 │   └── 03_exploratory_analysis.ipynb
 │
