@@ -92,6 +92,22 @@ The pipeline transforms raw transaction records into actionable workforce recomm
 
 Initial exploratory analysis focuses on understanding customer demand patterns across time and store locations.
 
+### Daily Transaction Volume and Demand Trend
+
+![Daily Demand Trend](reports/figures/daily_transaction_volume_and_demand_trend.png)
+
+Transaction volume demonstrates a strong upward trend from
+January through June 2023, highlighting the importance of
+adapting staffing levels to changing customer demand.
+
+### Average Hourly Demand by Store
+
+![Hourly Demand by Store](reports/figures/hourly_demand_by_store.png)
+
+All three locations experience a pronounced morning rush,
+but afternoon and evening demand patterns vary by store.
+These findings support location-specific staffing recommendations.
+
 ### Key Findings
 
 | Metric | Observation |
