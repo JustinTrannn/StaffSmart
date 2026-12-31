@@ -16,6 +16,9 @@ __pycache__/
 data/raw/
 data/processed/
 
+# Figures
+reports/figures/
+
 # Saved machine learning models
 *.pkl
 *.joblib
