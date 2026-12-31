@@ -94,7 +94,7 @@ Initial exploratory analysis focuses on understanding customer demand patterns a
 
 ### Daily Transaction Volume and Demand Trend
 
-![Daily Demand Trend](reports/figures/daily_transaction_volume_and_demand_trend.png)
+![Daily Demand Trend](reports/readme_figures/daily_transaction_volume_and_demand_trend.png)
 
 Transaction volume demonstrates a strong upward trend from
 January through June 2023, highlighting the importance of
@@ -102,7 +102,7 @@ adapting staffing levels to changing customer demand.
 
 ### Average Hourly Demand by Store
 
-![Hourly Demand by Store](reports/figures/hourly_demand_by_store.png)
+![Hourly Demand by Store](reports/readme_figures/hourly_demand_by_store.png)
 
 All three locations experience a pronounced morning rush,
 but afternoon and evening demand patterns vary by store.
